@@ -8,7 +8,7 @@ The basic layout of the engine follows the principle of a layered design for max
 As you can see, it therefore follows naturally that the Engine itself is fully re-usable - it does not know or care what game is attached to the top of it. It also should be easily seen that the game does not know or care which framework or SDK is being used. For example, when rendering the game, the only thing it cares for it that the engine is capable of drawing objects to the screen - whether it is being drawn by our own openGL renderer, some other openGL implementation, a directX implementation or indeed any other graphics-capable framework. This means we can 'unplug' the engine from its Windows framework and simply 'plug in' the additional PS3 components as we need them.
 
 ##Further Engine Breakdown##
-![Engine Breakdown](http://s30.postimg.org/o494dj601/Engine_Breakdown.png)
+![Engine Breakdown](http://s27.postimg.org/mrc1amejn/Engine_Breakdown.png)
 
 This shows a still very high-level breakdown of the engine architecture, breaking each layer down into more manageable sections. These are outlined below:
 
@@ -29,6 +29,7 @@ This layer is responsible for all shared platform lower level implementation cod
 * Resource Manager: Responsible for loading & unloading textures, meshes, audio effects etc.
 * Debug: Responsible for keeping track of key information for display to the screen, and for logging important events for debugging.
 * Loop Manager: The game's entry & exit point, and the main drive behind the game. Responsible for starting any threads necessary, keeping those threads running at the desired frame-rate for each one  and cleaning up at the end of the program.
+* AI: Responsible for running AI algorithms.
 
 ###Engine Layer###
 
